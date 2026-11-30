@@ -76,7 +76,7 @@ def draw_force(screen, body, camera_center, force_scale=30):    # 화면, 물체
     pygame.draw.polygon(screen, color, [end, left, right])
 
 
-# 토크, 힘크기, 반사 모드 표시
+# 토크, 힘크기, 반사 모드, 광선 개수 표시
 def draw_physics_info(screen, body, font, reflection_mode, ray_num):
     torque = body.torque
     force_size = body.force.magnitude()

@@ -120,11 +120,11 @@ while running:
                 else:
                     shape_mode = "Triangle"
 
-                # 물체의 형태를 바꾸고 운동 상태 초기화
+                # 물체의 형태를 변경하고 운동 상태 초기화
                 body = body_shape(shape_mode)
                 initial_center = Vector2D(body.center.x, body.center.y)
 
-                # 물체에 맞는 광원 너비 변경
+                # 새 물체에 맞는 광원 너비 변경
                 max_radius = max(
                     vertex.magnitude()
                     for vertex in body.local_vertices
