@@ -48,8 +48,8 @@ def body_shape(shape):
             y=450,
             vertices=[
                 (200, 0),
-                (-100, -half_width),
-                (-100, half_width)
+                (-100, half_width),
+                (-100, -half_width)
             ],
             mass=1
         )
