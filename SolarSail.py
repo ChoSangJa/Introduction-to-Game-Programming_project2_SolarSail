@@ -101,7 +101,7 @@ while running:
                 body.rotate(-10, in_radians=False)  # 시계 방향 10도 회전
 
             elif event.key == pygame.K_UP:
-                light.ray_num += 30  # 광선 20개 증가
+                light.ray_num += 30  # 광선 30개 증가
 
             elif event.key == pygame.K_DOWN:
                 light.ray_num = max(1, light.ray_num - 30)  # 최소 1개
@@ -120,11 +120,11 @@ while running:
                 else:
                     shape_mode = "Triangle"
 
-                # 새 물체를 생성하여 운동 상태 초기화
+                # 물체의 형태를 바꾸고 운동 상태 초기화
                 body = body_shape(shape_mode)
                 initial_center = Vector2D(body.center.x, body.center.y)
 
-                # 새 물체에 맞는 광원 너비 변경
+                # 물체에 맞는 광원 너비 변경
                 max_radius = max(
                     vertex.magnitude()
                     for vertex in body.local_vertices
