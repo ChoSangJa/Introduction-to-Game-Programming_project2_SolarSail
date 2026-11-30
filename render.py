@@ -6,7 +6,7 @@ from light import Ray
 OBJECT_COLOR = (255, 255, 255)
 GRID_COLOR = (50, 50, 50)
 LIGHT_COLOR = (255, 220, 80)    # 입사광: 노란색
-REFLECTED_COLOR = (80, 200, 255)   # 정반사광: 하늘색
+REFLECTED_COLOR = (80, 200, 255)   # 반사광: 하늘색
 
 
 def world_to_screen(world_pos: Vector2D, camera_center: Vector2D, screen):      # 월드 좌표에서 화면 기준 좌표로 변환
